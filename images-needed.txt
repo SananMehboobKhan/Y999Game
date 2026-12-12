@@ -1,0 +1,11 @@
+y999-slot-games.webp  |  index.html  |  Mini Games section - Slot Games
+y999-card-games.webp  |  index.html  |  Mini Games section - Card Games
+y999-fish-shooting.webp  |  index.html  |  Mini Games section - Fish Shooting Games
+y999-crash-game.webp  |  index.html  |  Mini Games section - Aviator-Style Crash Games
+y999-prediction-games.webp  |  index.html  |  Mini Games section - Sports and Prediction Games
+y999-home-hero.webp  |  index.html  |  Main app screenshot / lobby
+y999-deposit-wallet.webp  |  index.html  |  Deposit / wallet screenshot
+y999-register-screen.webp  |  register.html  |  Registration screen screenshot
+y999-login-screen.webp  |  login.html  |  Login screen screenshot
+y999-safe-download-thumb.webp  |  blog.html  |  Blog thumbnail - How to Download Y999 APK Safely on Android
+y999-withdrawal-pending-thumb.webp  |  blog.html  |  Blog thumbnail - Y999 Withdrawal Pending? Common Reasons and Fixes
